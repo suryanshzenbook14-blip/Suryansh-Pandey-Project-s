@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<defs>
+ <filter id="shadow"><feDropShadow dx="0" dy="7" stdDeviation="12" flood-color="#18263D" flood-opacity=".08"/></filter>
+ <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B7CFA"/><stop offset="1" stop-color="#7B61D9"/></linearGradient>
+ <style>
+ .t{font-family:Inter,Arial,sans-serif;fill:#18263D} .m{font-family:Inter,Arial,sans-serif;fill:#758197}
+ .b{font-family:Inter,Arial,sans-serif} .card{fill:#fff}
+ </style>
+</defs>
+<rect width="1440" height="900" fill="#F6F8FC"/>
+
+<!-- sidebar -->
+<rect width="238" height="900" fill="#fff"/>
+<text x="34" y="48" class="t" font-size="22" font-weight="800">LEARNLY</text>
+<text x="34" y="69" class="m" font-size="11">LEARNING INTELLIGENCE</text>
+<rect x="18" y="104" width="202" height="46" rx="12" fill="#EEF1FF"/>
+<text x="48" y="133" class="t" font-size="14" font-weight="700">⌂</text><text x="74" y="133" class="t" font-size="14" font-weight="700">Dashboard</text>
+<text x="48" y="187" class="m" font-size="14">▦</text><text x="74" y="187" class="m" font-size="14">My Courses</text>
+<text x="48" y="239" class="m" font-size="14">◒</text><text x="74" y="239" class="m" font-size="14">Practice</text>
+<text x="48" y="291" class="m" font-size="14">◇</text><text x="74" y="291" class="m" font-size="14">Insights</text>
+<text x="48" y="343" class="m" font-size="14">★</text><text x="74" y="343" class="m" font-size="14">Achievements</text>
+<text x="34" y="411" class="m" font-size="11" font-weight="700">ACCOUNT</text>
+<text x="48" y="455" class="m" font-size="14">⚙</text><text x="74" y="455" class="m" font-size="14">Settings</text>
+<text x="48" y="507" class="m" font-size="14">?</text><text x="74" y="507" class="m" font-size="14">Help</text>
+<rect x="24" y="760" width="190" height="110" rx="16" fill="#F3F5FA"/>
+<text x="42" y="789" class="t" font-size="13" font-weight="700">Weekly goal</text>
+<text x="42" y="823" class="t" font-size="25" font-weight="800">4.5 / 6 hrs</text>
+<rect x="42" y="839" width="150" height="7" rx="4" fill="#E1E5ED"/><rect x="42" y="839" width="113" height="7" rx="4" fill="url(#grad)"/>
+<text x="42" y="861" class="m" font-size="10">75% complete</text>
+
+<!-- header -->
+<text x="276" y="55" class="t" font-size="28" font-weight="800">Good afternoon, Alex 👋</text>
+<text x="276" y="81" class="m" font-size="14">Your learning is trending upward. Here’s your intelligence report.</text>
+<rect x="1150" y="29" width="54" height="40" rx="12" fill="#fff" stroke="#E4E8F0"/><text x="1169" y="55" class="t" font-size="17">⌕</text>
+<rect x="1216" y="29" width="40" height="40" rx="20" fill="url(#grad)"/><text x="1226" y="55" fill="#fff" class="b" font-size="12" font-weight="700">AS</text>
+
+<!-- metric cards -->
+<g filter="url(#shadow)">
+<rect x="276" y="115" width="250" height="116" rx="18" class="card"/>
+<rect x="544" y="115" width="250" height="116" rx="18" class="card"/>
+<rect x="812" y="115" width="250" height="116" rx="18" class="card"/>
+</g>
+<text x="300" y="145" class="m" font-size="12">LEARNING STREAK</text><text x="300" y="181" class="t" font-size="28" font-weight="800">12 days</text><text x="300" y="208" fill="#24A879" class="b" font-size="12">↑ 3 days this month</text>
+<text x="568" y="145" class="m" font-size="12">AVG. PERFORMANCE</text><text x="568" y="181" class="t" font-size="28" font-weight="800">84%</text><text x="568" y="208" fill="#24A879" class="b" font-size="12">↑ 8% vs last month</text>
+<text x="836" y="145" class="m" font-size="12">PREDICTED SCORE</text><text x="836" y="181" class="t" font-size="28" font-weight="800">91%</text><text x="836" y="208" class="m" font-size="12">Based on recent activity</text>
+
+<!-- progress card -->
+<g filter="url(#shadow)">
+<rect x="276" y="257" width="786" height="260" rx="18" class="card"/>
+</g>
+<text x="302" y="291" class="t" font-size="20" font-weight="700">Learning progress</text>
+<text x="302" y="315" class="m" font-size="12">Performance across your active courses</text>
+<text x="302" y="357" class="t" font-size="14" font-weight="700">Data Structures</text><text x="820" y="357" class="t" font-size="14" font-weight="700">88%</text>
+<rect x="302" y="369" width="530" height="10" rx="5" fill="#E7EAF1"/><rect x="302" y="369" width="466" height="10" rx="5" fill="url(#grad)"/>
+<text x="302" y="412" class="t" font-size="14" font-weight="700">Web Development</text><text x="820" y="412" class="t" font-size="14" font-weight="700">76%</text>
+<rect x="302" y="424" width="530" height="10" rx="5" fill="#E7EAF1"/><rect x="302" y="424" width="403" height="10" rx="5" fill="#7C9AFB"/>
+<text x="302" y="467" class="t" font-size="14" font-weight="700">Machine Learning</text><text x="820" y="467" class="t" font-size="14" font-weight="700">91%</text>
+<rect x="302" y="479" width="530" height="10" rx="5" fill="#E7EAF1"/><rect x="302" y="479" width="482" height="10" rx="5" fill="#5B7CFA"/>
+
+<!-- right prediction -->
+<g filter="url(#shadow)">
+<rect x="1086" y="115" width="286" height="402" rx="18" class="card"/>
+</g>
+<text x="1112" y="149" class="t" font-size="19" font-weight="700">AI learning insight</text>
+<text x="1112" y="173" class="m" font-size="12">Personalized recommendations</text>
+<circle cx="1229" cy="235" r="72" fill="#F0F2FF"/>
+<circle cx="1229" cy="235" r="72" fill="none" stroke="#DDE2F7" stroke-width="12"/>
+<path d="M1229 163 A72 72 0 1 1 1172 278" fill="none" stroke="#5B7CFA" stroke-width="12" stroke-linecap="round"/>
+<text x="1204" y="241" class="t" font-size="28" font-weight="800">91%</text>
+<text x="1197" y="261" class="m" font-size="11">predicted</text>
+<text x="1112" y="340" class="t" font-size="14" font-weight="700">You're on track for an A</text>
+<text x="1112" y="365" class="m" font-size="12">Your quiz accuracy and study</text>
+<text x="1112" y="384" class="m" font-size="12">consistency are improving.</text>
+<rect x="1112" y="412" width="234" height="40" rx="10" fill="#EEF1FF"/>
+<text x="1130" y="437" fill="#4D68D8" class="b" font-size="12" font-weight="700">Review weak topics →</text>
+<text x="1112" y="480" class="m" font-size="11">Updated today · 2:30 PM</text>
+
+<!-- courses -->
+<text x="276" y="555" class="t" font-size="20" font-weight="700">Continue learning</text>
+<text x="960" y="555" class="m" font-size="12">View all →</text>
+<g filter="url(#shadow)">
+<rect x="276" y="574" width="250" height="184" rx="18" class="card"/>
+<rect x="544" y="574" width="250" height="184" rx="18" class="card"/>
+<rect x="812" y="574" width="250" height="184" rx="18" class="card"/>
+</g>
+<rect x="296" y="594" width="210" height="55" rx="12" fill="#EEF1FF"/><text x="315" y="628" class="t" font-size="13" font-weight="700">DSA · Arrays &amp; Trees</text>
+<text x="296" y="681" class="t" font-size="14" font-weight="700">Module 6 of 8</text><text x="296" y="704" class="m" font-size="11">68% complete</text>
+<rect x="296" y="716" width="210" height="7" rx="4" fill="#E5E8F0"/><rect x="296" y="716" width="143" height="7" rx="4" fill="url(#grad)"/>
+<rect x="296" y="735" width="94" height="28" rx="8" fill="#18263D"/><text x="318" y="754" fill="#fff" class="b" font-size="11" font-weight="700">Resume</text>
+
+<rect x="564" y="594" width="210" height="55" rx="12" fill="#EAF8F4"/><text x="583" y="628" class="t" font-size="13" font-weight="700">ML · Model Evaluation</text>
+<text x="564" y="681" class="t" font-size="14" font-weight="700">Module 4 of 6</text><text x="564" y="704" class="m" font-size="11">82% complete</text>
+<rect x="564" y="716" width="210" height="7" rx="4" fill="#E5E8F0"/><rect x="564" y="716" width="172" height="7" rx="4" fill="#35B98B"/>
+<rect x="564" y="735" width="94" height="28" rx="8" fill="#18263D"/><text x="586" y="754" fill="#fff" class="b" font-size="11" font-weight="700">Resume</text>
+
+<rect x="832" y="594" width="210" height="55" rx="12" fill="#FFF4E7"/><text x="851" y="628" class="t" font-size="13" font-weight="700">Web · React Basics</text>
+<text x="832" y="681" class="t" font-size="14" font-weight="700">Module 3 of 7</text><text x="832" y="704" class="m" font-size="11">43% complete</text>
+<rect x="832" y="716" width="210" height="7" rx="4" fill="#E5E8F0"/><rect x="832" y="716" width="90" height="7" rx="4" fill="#E9A44B"/>
+<rect x="832" y="735" width="94" height="28" rx="8" fill="#18263D"/><text x="854" y="754" fill="#fff" class="b" font-size="11" font-weight="700">Resume</text>
+
+<!-- bottom insights -->
+<g filter="url(#shadow)">
+<rect x="1086" y="537" width="286" height="221" rx="18" class="card"/>
+</g>
+<text x="1112" y="571" class="t" font-size="18" font-weight="700">Focus next</text>
+<text x="1112" y="597" class="m" font-size="12">Adaptive study plan</text>
+<circle cx="1121" cy="632" r="5" fill="#5B7CFA"/><text x="1135" y="637" class="t" font-size="12">Graph algorithms</text><text x="1290" y="637" class="m" font-size="11">25 min</text>
+<circle cx="1121" cy="674" r="5" fill="#35B98B"/><text x="1135" y="679" class="t" font-size="12">Model metrics quiz</text><text x="1290" y="679" class="m" font-size="11">15 min</text>
+<circle cx="1121" cy="716" r="5" fill="#E9A44B"/><text x="1135" y="721" class="t" font-size="12">React hooks review</text><text x="1290" y="721" class="m" font-size="11">20 min</text>
+<text x="1112" y="747" fill="#5B7CFA" class="b" font-size="11" font-weight="700">Start 60-minute plan →</text>
+
+<!-- gamification -->
+<text x="276" y="817" class="m" font-size="12">LEVEL 14</text><text x="276" y="842" class="t" font-size="18" font-weight="700">Knowledge Builder</text>
+<rect x="472" y="828" width="320" height="8" rx="4" fill="#E5E8F0"/><rect x="472" y="828" width="232" height="8" rx="4" fill="url(#grad)"/>
+<text x="804" y="837" class="m" font-size="11">2,320 / 3,200 XP</text>
+<text x="920" y="837" class="m" font-size="11">🔥 12-day streak</text>
+</svg>
